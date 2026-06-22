@@ -1,0 +1,707 @@
+========================================================================
+              Full Transcription Score (melody + harmony)
+========================================================================
+Key:   D:min
+Tempo: 152 BPM
+Melody notes: 513
+Chord beats:  700
+
+Measure 001     0.14s -    1.72s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.63:D5/0.95s
+
+Measure 002     1.72s -    3.30s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:D5/0.26s  0.26:F#5/0.16s  0.42:G5/0.21s  0.63:D5/0.95s
+
+Measure 003     3.30s -    4.88s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:G5/0.56s  0.70:D5/0.49s
+
+Measure 004     4.88s -    6.46s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  (rest)
+
+Measure 005     6.46s -    8.03s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.44:B4/0.60s  1.04:A4/0.42s  1.46:F#4/0.12s
+
+Measure 006     8.03s -    9.61s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:F#4/0.46s  0.46:D5/0.37s  0.84:B3/0.26s  1.21:D4/0.37s
+
+Measure 007     9.61s -   11.19s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:D4/0.21s  0.23:D5/0.26s  0.49:D4/0.37s  0.86:C4/0.33s  1.18:D4/0.19s  1.37:C4/0.21s
+
+Measure 008    11.19s -   12.77s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:C4/0.02s  0.02:C5/0.21s  0.23:D5/0.19s  0.42:G5/0.74s  1.16:B4/0.42s
+
+Measure 009    12.77s -   14.35s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:B4/0.02s  0.02:C5/0.39s  0.42:D5/0.23s  1.16:D4/0.42s
+
+Measure 010    14.35s -   15.93s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:D4/0.00s  0.00:G5/0.35s  0.35:D5/0.21s  0.56:B4/0.23s  0.79:F#4/0.44s  1.23:E4/0.30s  1.53:B4/0.05s
+
+Measure 011    15.93s -   17.51s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:B4/0.21s  0.21:C5/0.14s  0.35:D5/0.39s  0.74:B3/0.33s  1.07:D4/0.37s  1.44:G5/0.14s
+
+Measure 012    17.51s -   19.09s
+  Harmony: 0.00: G:maj [G3 B3 D4] | 0.39: D:min [D3 F3 A3] | 1.18: A:min [A3 C4 E4]
+  Melody:  0.00:G5/0.23s  0.23:D5/0.28s  0.51:F4/0.58s  1.09:G#4/0.35s  1.44:B4/0.14s
+
+Measure 013    19.09s -   20.67s
+  Harmony: 0.00: A:min [A3 C4 E4]
+  Melody:  0.00:B4/0.09s  0.09:C5/0.19s  0.28:D5/0.33s  0.60:C5/0.79s  1.39:B4/0.19s
+
+Measure 014    20.67s -   22.24s
+  Harmony: 0.00: E:min [E3 G3 B3] | 1.18: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:B4/0.84s  0.95:G4/0.44s  1.39:A4/0.19s
+
+Measure 015    22.24s -   23.82s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:A4/0.12s  0.21:B4/0.37s  0.95:A4/0.39s  1.35:C4/0.21s  1.56:D#4/0.02s
+
+Measure 016    23.82s -   25.40s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D#4/0.98s  0.98:C4/0.60s
+
+Measure 017    25.40s -   26.98s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:C4/0.05s  0.05:D#4/0.28s  0.35:B3/0.30s  0.65:D4/0.30s  0.95:B3/0.21s  1.16:D4/0.21s  1.37:F#4/0.21s
+
+Measure 018    26.98s -   28.56s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4] | 0.39: G:maj [G3 B3 D4]
+  Melody:  0.00:F#4/0.33s  0.33:D5/0.39s  0.72:B3/0.26s  1.11:D4/0.46s
+
+Measure 019    28.56s -   30.14s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:D4/0.12s  0.12:D5/0.16s  0.28:G4/0.14s  0.42:D4/0.67s  1.09:G5/0.21s  1.30:D5/0.23s  1.53:C5/0.05s
+
+Measure 020    30.14s -   31.72s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:C5/0.09s  0.09:B4/0.39s  0.49:D4/0.26s  0.74:C4/0.33s  1.39:B4/0.19s
+
+Measure 021    31.72s -   33.30s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:B4/0.05s  0.05:C5/0.16s  0.21:D5/0.23s  1.18:F#4/0.39s
+
+Measure 022    33.30s -   34.88s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:F#4/0.19s  0.19:D5/0.39s  0.58:C5/0.37s  0.95:B4/0.39s  1.35:D5/0.23s
+
+Measure 023    34.88s -   36.46s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:D5/0.16s  0.16:C4/0.14s  0.30:D4/0.26s  0.56:C4/0.28s  0.84:D4/0.28s  1.11:C5/0.19s  1.30:D5/0.16s  1.46:G5/0.12s
+
+Measure 024    36.46s -   38.03s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:G5/0.09s  0.09:D5/0.79s  0.88:B4/0.42s  1.30:C5/0.28s
+
+Measure 025    38.03s -   39.61s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:C5/0.09s  0.09:D5/0.37s  0.46:B3/0.16s  0.63:D5/0.23s  0.86:F#4/0.42s  1.28:G5/0.30s
+
+Measure 026    39.61s -   41.19s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:G5/0.05s  0.05:D5/0.39s  0.44:E5/0.14s  0.58:B4/0.81s  1.39:C5/0.16s  1.56:D5/0.02s
+
+Measure 027    41.19s -   42.77s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:D5/0.28s  0.39:B3/0.12s  0.51:D5/0.33s  0.84:D4/0.63s  1.49:C5/0.09s
+
+Measure 028    42.77s -   44.35s
+  Harmony: 0.00: F:maj [F3 A3 C4] | 0.79: E:min [E3 G3 B3]
+  Melody:  0.00:C5/0.33s  0.33:F4/0.44s  0.79:B4/0.79s
+
+Measure 029    44.35s -   45.93s
+  Harmony: 0.00: A:min [A3 C4 E4]
+  Melody:  0.00:B4/0.05s  0.05:E5/0.44s  0.63:C4/0.23s  0.86:E5/0.65s
+
+Measure 030    45.93s -   47.51s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.14:D5/0.12s  0.26:A4/0.35s  0.60:F#4/0.21s  0.81:D5/0.35s  1.16:A4/0.42s
+
+Measure 031    47.51s -   49.09s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:C5/0.19s  0.88:A4/0.28s  1.16:D#4/0.39s
+
+Measure 032    49.09s -   50.67s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  1.28:G4/0.16s  1.44:F#4/0.14s
+
+Measure 033    50.67s -   52.24s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:F#4/0.09s  0.09:F4/0.51s  0.77:D4/0.37s  1.14:A4/0.14s  1.28:F4/0.16s  1.44:A4/0.14s
+
+Measure 034    52.24s -   53.80s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:A4/0.05s  0.05:E5/0.42s  0.46:D5/0.58s
+
+Measure 035    53.80s -   55.38s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.07:D4/1.21s
+
+Measure 036    55.38s -   56.96s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.81:B3/0.77s
+
+Measure 037    56.96s -   58.54s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:B3/0.05s  0.86:D4/0.42s  1.42:F#4/0.16s
+
+Measure 038    58.54s -   60.12s
+  Harmony: 0.00: A:maj7 [A3 C#4 E4 G#4]
+  Melody:  0.00:F#4/0.02s  0.02:C#5/0.33s  0.35:B3/0.44s  0.79:B4/0.37s  1.16:E4/0.42s
+
+Measure 039    60.12s -   61.70s
+  Harmony: 0.00: A:maj7 [A3 C#4 E4 G#4]
+  Melody:  0.00:E4/0.02s  0.09:E5/0.12s  0.21:C#4/0.39s  0.60:B3/0.21s  0.81:B4/0.77s
+
+Measure 040    61.70s -   63.27s
+  Harmony: 0.00: A:maj7 [A3 C#4 E4 G#4]
+  Melody:  0.00:B4/0.05s  0.05:C#5/0.33s  0.53:B3/0.26s  0.79:C#4/0.26s  1.04:A4/0.16s  1.21:C#5/0.19s  1.39:C#4/0.19s
+
+Measure 041    63.27s -   64.85s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:C#4/0.05s  0.05:C5/0.19s  0.77:C4/0.44s  1.21:D5/0.19s  1.39:C5/0.19s
+
+Measure 042    64.85s -   66.43s
+  Harmony: 0.00: G:min [G3 A#3 D4]
+  Melody:  0.05:D5/0.19s  0.23:B4/0.12s  0.35:D4/0.46s  0.81:B3/0.72s
+
+Measure 043    66.43s -   68.01s
+  Harmony: 0.00: G:min [G3 A#3 D4] | 1.18: F:maj [F3 A3 C4]
+  Melody:  0.02:D5/0.44s  0.46:D4/0.35s  0.81:D5/0.16s  0.98:C5/0.44s  1.42:A#4/0.16s
+
+Measure 044    68.01s -   69.59s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:C5/0.53s  0.60:F4/0.23s  0.84:C5/0.26s  1.39:C4/0.19s
+
+Measure 045    69.59s -   71.17s
+  Harmony: 0.00: F#:maj7 [F#3 A#3 C#4 F4]
+  Melody:  0.00:C4/0.02s  0.02:C#5/0.39s  0.46:C5/0.19s  1.21:C#5/0.37s
+
+Measure 046    71.17s -   72.72s
+  Harmony: 0.00: F#:maj7 [F#3 A#3 C#4 F4]
+  Melody:  0.00:C#5/0.16s
+
+Measure 047    72.72s -   74.30s
+  Harmony: 0.00: G:min [G3 A#3 D4]
+  Melody:  0.05:C5/0.28s
+
+Measure 048    74.30s -   75.84s
+  Harmony: 0.00: G:min [G3 A#3 D4] | 0.39: A:min [A3 C4 E4]
+  Melody:  0.05:D5/0.21s  0.72:A4/0.16s  0.91:E5/0.21s  1.11:A4/0.37s  1.49:C#5/0.05s
+
+Measure 049    75.84s -   77.37s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:C#5/0.19s  0.19:D5/0.19s  0.37:A4/0.63s  1.00:F#4/0.16s  1.16:C#5/0.37s
+
+Measure 050    77.37s -   78.95s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:C#5/0.12s  0.12:D5/0.35s  0.46:D4/0.19s  0.65:F#4/0.19s  0.84:D4/0.23s  1.07:A4/0.14s  1.21:D5/0.37s
+
+Measure 051    78.95s -   80.53s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D5/0.02s  0.02:A4/0.30s  1.02:D5/0.28s  1.35:E5/0.23s
+
+Measure 052    80.53s -   82.11s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:E5/0.56s  0.56:A4/0.14s  0.70:C#4/0.46s  1.16:C#5/0.23s  1.39:B4/0.19s
+
+Measure 053    82.11s -   83.68s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:B4/0.23s  0.23:A4/0.74s  1.23:A4/0.14s  1.37:C#5/0.21s
+
+Measure 054    83.68s -   85.26s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:C#5/0.05s  0.05:E5/0.19s  0.23:D#5/0.12s  0.77:D#4/0.49s
+
+Measure 055    85.26s -   86.84s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.39:B3/0.21s  0.60:F#4/0.37s  0.98:D5/0.23s  1.21:B4/0.37s
+
+Measure 056    86.84s -   88.42s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:B4/0.07s  0.07:E5/0.19s  0.26:F5/0.12s  0.37:A#4/0.28s  0.65:E5/0.28s  0.93:A#4/0.14s  1.07:D5/0.35s
+
+Measure 057    88.42s -   90.00s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.28:D4/0.28s  0.56:A4/0.46s  1.04:F#4/0.14s  1.18:C#5/0.39s
+
+Measure 058    90.00s -   91.58s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:C#5/0.09s  0.09:D5/0.14s  0.23:C5/0.28s  1.02:C5/0.21s  1.23:D5/0.35s
+
+Measure 059    91.58s -   93.16s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D5/0.74s  0.74:G4/0.12s  0.86:A4/0.16s  1.02:D5/0.35s  1.37:E5/0.21s
+
+Measure 060    93.16s -   94.74s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:E5/0.53s  0.53:A4/0.30s  0.84:C#4/0.12s  1.07:A#3/0.16s  1.23:F#4/0.19s
+
+Measure 061    94.74s -   96.32s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.23:B3/0.19s  0.42:F#4/0.21s  0.63:C#5/0.19s  0.81:D5/0.37s  1.21:B3/0.23s
+
+Measure 062    96.32s -   97.90s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.02:F5/0.21s  0.33:A4/0.33s
+
+Measure 063    97.90s -   99.47s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.02:F#4/0.12s  0.23:D5/0.28s  0.84:A4/0.53s  1.37:D5/0.21s
+
+Measure 064    99.47s -  101.05s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:E5/0.16s  0.65:E5/0.21s  0.86:A4/0.33s
+
+Measure 065   101.05s -  102.63s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.42:D5/0.37s  0.84:D4/0.35s  1.18:C4/0.12s  1.30:D4/0.23s  1.53:C4/0.05s
+
+Measure 066   102.63s -  104.21s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:C4/0.12s  0.12:D4/0.23s  0.35:D5/0.21s  0.56:E5/0.19s  0.74:F#4/0.23s  0.98:G4/0.14s  1.21:C4/0.12s  1.37:D5/0.21s
+
+Measure 067   104.21s -  105.79s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D5/0.12s  0.12:D4/0.16s  0.37:D5/0.65s  1.02:A4/0.19s  1.21:B3/0.12s  1.32:D4/0.26s
+
+Measure 068   105.79s -  107.37s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4] | 0.39: G:min [G3 A#3 D4]
+  Melody:  0.02:B3/0.12s  0.14:D4/0.26s  0.39:B3/0.16s  0.56:D4/0.21s  0.91:D4/0.26s  1.18:B3/0.16s  1.39:G5/0.19s
+
+Measure 069   107.37s -  108.95s
+  Harmony: 0.00: G:min [G3 A#3 D4]
+  Melody:  0.00:G5/0.02s  0.02:B3/0.12s  0.21:D5/0.23s  0.44:A4/0.21s  0.65:D4/0.14s  0.79:A#3/0.16s  0.95:D4/0.63s
+
+Measure 070   108.95s -  110.53s
+  Harmony: 0.00: G:min [G3 A#3 D4]
+  Melody:  0.00:D4/0.79s  0.81:E5/0.16s  0.98:D4/0.58s  1.56:G4/0.02s
+
+Measure 071   110.53s -  112.11s
+  Harmony: 0.00: G:min [G3 A#3 D4] | 0.39: D:maj [D3 F#3 A3]
+  Melody:  0.00:G4/0.12s  0.12:D4/0.28s  0.39:F#4/0.16s  0.56:A4/0.26s  0.81:D5/0.37s
+
+Measure 072   112.11s -  113.68s
+  Harmony: 0.00: D:maj [D3 F#3 A3]
+  Melody:  0.58:A4/0.21s  1.21:D5/0.16s  1.37:E5/0.21s
+
+Measure 073   113.68s -  115.26s
+  Harmony: 0.00: D:maj [D3 F#3 A3] | 0.79: G:maj7 [G3 B3 D4 F#4]
+  Melody:  0.00:D4/0.35s  0.60:E5/0.23s  0.84:B4/0.28s  1.21:F#4/0.35s  1.56:B3/0.02s
+
+Measure 074   115.26s -  116.84s
+  Harmony: 0.00: G:maj7 [G3 B3 D4 F#4]
+  Melody:  0.00:B3/0.39s  1.14:F#4/0.21s  1.39:E5/0.19s
+
+Measure 075   116.84s -  118.42s
+  Harmony: 0.00: G:maj7 [G3 B3 D4 F#4]
+  Melody:  0.00:E5/0.09s  0.09:F#4/0.30s  1.21:F#4/0.16s
+
+Measure 076   118.42s -  120.00s
+  Harmony: 0.00: G:maj7 [G3 B3 D4 F#4]
+  Melody:  1.21:D5/0.19s  1.39:E5/0.16s
+
+Measure 077   120.00s -  121.58s
+  Harmony: 0.00: G:maj7 [G3 B3 D4 F#4]
+  Melody:  0.42:E5/0.23s  1.23:A4/0.28s
+
+Measure 078   121.58s -  123.16s
+  Harmony: 0.00: G:maj7 [G3 B3 D4 F#4]
+  Melody:  0.44:G5/0.21s  0.65:F#4/0.30s  0.95:B3/0.26s  1.21:F4/0.35s  1.56:F#4/0.02s
+
+Measure 079   123.16s -  124.76s
+  Harmony: 0.00: G:maj7 [G3 B3 D4 F#4]
+  Melody:  0.00:F#4/0.14s  0.60:B3/0.19s  0.79:F#4/0.16s  1.23:D5/0.12s  1.35:D4/0.26s
+
+Measure 080   124.76s -  126.34s
+  Harmony: 0.00: G:maj7 [G3 B3 D4 F#4] | 0.39: F:maj [F3 A3 C4]
+  Melody:  0.00:D4/0.05s  0.05:B4/0.39s  0.51:A#4/0.14s  0.65:A4/0.46s  1.11:A#4/0.35s  1.46:C5/0.12s
+
+Measure 081   126.34s -  127.92s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:C5/0.60s  0.86:F4/0.49s  1.35:A4/0.21s
+
+Measure 082   127.92s -  129.50s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.16:A4/0.42s  0.58:F4/0.23s  0.81:C5/0.19s  1.00:F4/0.56s  1.56:C4/0.02s
+
+Measure 083   129.50s -  131.08s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:C4/0.14s  0.14:F4/0.35s  0.49:C5/0.37s  0.86:F4/0.72s
+
+Measure 084   131.08s -  132.66s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:F4/1.32s
+
+Measure 085   132.66s -  134.23s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  (rest)
+
+Measure 086   134.23s -  135.81s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.12:C5/0.14s  0.26:E5/1.18s
+
+Measure 087   135.81s -  137.39s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.12:F5/0.19s  0.86:C5/0.30s
+
+Measure 088   137.39s -  138.97s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  (rest)
+
+Measure 089   138.97s -  140.55s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.07:A4/0.42s  0.49:A#4/0.35s  0.84:C5/0.39s  1.23:A4/0.35s
+
+Measure 090   140.55s -  142.13s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:A4/0.00s  0.00:C5/0.46s  0.46:F5/0.26s  0.72:C5/0.42s  1.14:A4/0.21s  1.35:D4/0.23s
+
+Measure 091   142.13s -  143.71s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:D4/0.14s  0.14:F4/0.26s  0.39:A4/0.42s  0.86:C5/0.28s
+
+Measure 092   143.71s -  145.29s
+  Harmony: 0.00: F:maj [F3 A3 C4] | 0.79: A#:maj7 [A#3 D4 F4 A4]
+  Melody:  0.28:C5/0.26s  0.53:E4/0.26s
+
+Measure 093   145.29s -  146.87s
+  Harmony: 0.00: A#:maj7 [A#3 D4 F4 A4]
+  Melody:  0.05:F#4/0.21s  0.26:A4/0.26s  0.51:D4/0.28s  0.79:A4/0.12s  0.91:D5/0.21s  1.14:A#4/0.33s
+
+Measure 094   146.87s -  148.45s
+  Harmony: 0.00: A#:maj7 [A#3 D4 F4 A4]
+  Melody:  0.84:D5/0.49s  1.42:D4/0.16s
+
+Measure 095   148.45s -  150.02s
+  Harmony: 0.00: A#:maj7 [A#3 D4 F4 A4] | 1.18: C:maj [C3 E3 G3]
+  Melody:  0.00:D4/0.14s  0.14:A#4/0.23s  0.37:D4/0.51s
+
+Measure 096   150.02s -  151.60s
+  Harmony: 0.00: C:maj [C3 E3 G3]
+  Melody:  0.86:C4/0.70s
+
+Measure 097   151.60s -  153.18s
+  Harmony: 0.00: C:maj [C3 E3 G3] | 0.79: F:maj [F3 A3 C4]
+  Melody:  (rest)
+
+Measure 098   153.18s -  154.76s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.19:C5/0.19s  0.37:C4/0.12s  0.49:F4/0.44s  1.23:C4/0.16s  1.39:F4/0.19s
+
+Measure 099   154.76s -  156.34s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:F4/0.07s  0.07:C5/0.21s  0.37:F4/0.19s  0.56:C4/0.28s
+
+Measure 100   156.34s -  157.92s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.02:C5/0.19s  0.77:A#4/0.26s  1.02:F4/0.46s  1.49:A4/0.09s
+
+Measure 101   157.92s -  159.50s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:A4/0.16s  0.16:F4/0.46s
+
+Measure 102   159.50s -  161.08s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.14:F4/0.44s  0.58:E5/0.26s  0.88:C4/0.46s  1.37:F5/0.21s
+
+Measure 103   161.08s -  162.66s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:F5/0.07s  0.07:A4/0.14s  0.21:F4/0.35s  0.56:A4/0.72s  1.28:C5/0.26s  1.53:F4/0.05s
+
+Measure 104   162.66s -  164.23s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:F4/0.46s  0.46:A#4/0.23s  0.70:F4/0.53s  1.23:A4/0.26s  1.49:F4/0.09s
+
+Measure 105   164.23s -  165.81s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:F4/0.39s  1.18:C5/0.39s
+
+Measure 106   165.81s -  167.39s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:C5/0.00s  0.00:E4/0.16s  0.16:C4/0.14s  0.49:A4/0.37s  0.86:C4/0.33s  1.18:C5/0.26s  1.44:F4/0.14s
+
+Measure 107   167.39s -  168.95s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:F4/0.00s  0.00:A4/0.12s  0.16:A#3/0.19s  0.56:C4/0.58s  1.14:C5/0.39s
+
+Measure 108   168.95s -  170.53s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.37:A4/0.28s  0.65:C4/0.46s  1.11:C5/0.28s  1.42:F4/0.16s
+
+Measure 109   170.53s -  172.11s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:F4/0.07s  0.07:A4/0.23s  0.30:A#4/0.16s  0.46:A#3/0.56s  1.02:A3/0.21s  1.23:A4/0.14s  1.37:F4/0.19s  1.56:D4/0.02s
+
+Measure 110   172.11s -  173.69s
+  Harmony: 0.00: F:maj [F3 A3 C4] | 1.18: G:min [G3 A#3 D4]
+  Melody:  0.00:D4/0.30s  0.30:F4/0.19s  0.81:F4/0.21s  1.02:G4/0.56s
+
+Measure 111   173.69s -  175.26s
+  Harmony: 0.00: G:min [G3 A#3 D4]
+  Melody:  0.00:G4/0.05s  0.60:A#3/0.98s
+
+Measure 112   175.26s -  176.84s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:A#3/0.14s  1.14:A4/0.39s
+
+Measure 113   176.84s -  178.42s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  1.51:G#4/0.07s
+
+Measure 114   178.42s -  180.00s
+  Harmony: 0.00: F:maj [F3 A3 C4] | 0.79: A#:maj [A#3 D4 F4]
+  Melody:  0.00:G#4/0.16s  0.16:C5/0.37s
+
+Measure 115   180.00s -  181.58s
+  Harmony: 0.00: A#:maj [A#3 D4 F4]
+  Melody:  0.19:A#4/0.23s  0.42:D5/0.21s  0.63:F4/0.16s  0.79:A#4/0.46s  1.25:F4/0.30s
+
+Measure 116   181.58s -  183.16s
+  Harmony: 0.00: G:min [G3 A#3 D4]
+  Melody:  0.09:D#4/0.16s  0.46:D4/0.35s  1.30:A#4/0.28s
+
+Measure 117   183.16s -  184.74s
+  Harmony: 0.00: G:min [G3 A#3 D4] | 0.39: F:maj [F3 A3 C4]
+  Melody:  0.00:A#4/0.05s  0.05:A#3/0.37s  0.42:F4/0.35s
+
+Measure 118   184.74s -  186.32s
+  Harmony: 0.00: F:maj [F3 A3 C4] | 0.39: E:min [E3 G3 B3]
+  Melody:  0.44:B4/0.39s  0.84:D5/0.37s  1.21:B4/0.37s
+
+Measure 119   186.32s -  187.90s
+  Harmony: 0.00: E:min [E3 G3 B3] | 0.39: C:maj [C3 E3 G3]
+  Melody:  0.00:B4/0.14s  0.14:A4/0.12s  0.26:G4/0.14s  0.39:D5/0.26s  0.65:D4/0.58s  1.23:D5/0.21s
+
+Measure 120   187.90s -  189.47s
+  Harmony: 0.00: C:maj [C3 E3 G3]
+  Melody:  0.05:C4/0.14s  0.23:D5/0.21s  0.44:E5/0.21s  0.65:C5/0.26s  0.91:G4/0.12s  1.02:E5/0.19s  1.23:D4/0.30s  1.53:G4/0.05s
+
+Measure 121   189.47s -  191.05s
+  Harmony: 0.00: C:maj [C3 E3 G3]
+  Melody:  0.00:G4/0.12s  0.42:C5/0.49s  0.91:D#4/0.63s  1.53:F5/0.05s
+
+Measure 122   191.05s -  192.63s
+  Harmony: 0.00: G:min [G3 A#3 D4]
+  Melody:  0.00:F5/0.23s  0.30:D5/0.33s  1.21:D4/0.37s
+
+Measure 123   192.63s -  194.21s
+  Harmony: 0.00: G:min [G3 A#3 D4] | 0.39: C#:dom7 [C#3 F3 G#3 B3]
+  Melody:  0.00:D4/0.42s  0.42:C#4/1.11s  1.53:A#4/0.05s
+
+Measure 124   194.21s -  195.79s
+  Harmony: 0.00: C#:dom7 [C#3 F3 G#3 B3]
+  Melody:  0.00:A#4/0.16s  0.21:C#5/0.23s  0.44:B4/0.19s  0.72:B3/0.86s
+
+Measure 125   195.79s -  197.37s
+  Harmony: 0.00: C#:dom7 [C#3 F3 G#3 B3] | 0.39: A:maj7 [A3 C#4 E4 G#4]
+  Melody:  0.00:B3/0.42s  0.42:E5/0.23s
+
+Measure 126   197.37s -  198.95s
+  Harmony: 0.00: A:maj7 [A3 C#4 E4 G#4]
+  Melody:  0.00:C#5/0.28s  0.28:A4/0.14s  0.42:C#5/0.30s  0.84:A4/0.37s  1.21:B4/0.37s
+
+Measure 127   198.95s -  200.53s
+  Harmony: 0.00: A:maj7 [A3 C#4 E4 G#4] | 0.39: A#:maj [A#3 D4 F4]
+  Melody:  0.00:B4/0.02s  0.02:C#5/0.30s
+
+Measure 128   200.53s -  202.11s
+  Harmony: 0.00: A#:maj [A#3 D4 F4] | 0.79: C:maj [C3 E3 G3]
+  Melody:  0.46:C5/0.37s  0.84:C4/0.28s  1.11:G4/0.21s  1.32:C5/0.26s
+
+Measure 129   202.11s -  203.69s
+  Harmony: 0.00: C:maj [C3 E3 G3] | 0.79: F:maj [F3 A3 C4]
+  Melody:  0.00:C5/0.81s  0.81:F5/0.42s  1.23:F4/0.35s
+
+Measure 130   203.69s -  205.26s
+  Harmony: 0.00: F:maj [F3 A3 C4]
+  Melody:  0.00:F4/0.91s  0.91:A3/0.23s  1.28:A3/0.23s
+
+Measure 131   205.26s -  206.84s
+  Harmony: 0.00: F:maj [F3 A3 C4] | 0.79: A#:maj [A#3 D4 F4]
+  Melody:  (rest)
+
+Measure 132   206.84s -  208.42s
+  Harmony: 0.00: A#:maj [A#3 D4 F4]
+  Melody:  (rest)
+
+Measure 133   208.42s -  210.00s
+  Harmony: 0.00: A#:maj [A#3 D4 F4] | 1.18: D:dom7 [D3 F#3 A3 C4]
+  Melody:  1.51:D4/0.07s
+
+Measure 134   210.00s -  211.58s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D4/0.21s  0.21:E4/0.14s  0.35:F#4/0.14s  0.88:G4/0.21s  1.18:B4/0.21s  1.39:B3/0.19s
+
+Measure 135   211.58s -  213.16s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:B3/0.37s  0.42:D5/0.21s  0.63:F#4/0.42s  1.04:G5/0.16s  1.21:D5/0.37s
+
+Measure 136   213.16s -  214.74s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D5/0.00s  0.00:D4/0.44s  0.44:D5/1.11s  1.56:C5/0.02s
+
+Measure 137   214.74s -  216.32s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:C5/0.28s  0.77:E4/0.42s
+
+Measure 138   216.32s -  217.90s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.33:A4/0.16s  0.49:F#4/0.33s  0.81:E4/0.51s  1.32:D5/0.26s
+
+Measure 139   217.90s -  219.48s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D5/0.05s  0.05:D4/0.77s  0.81:B3/0.16s  0.98:F#4/0.19s  1.16:A4/0.21s
+
+Measure 140   219.48s -  221.05s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.35:G#4/0.26s  0.67:E5/0.21s  0.88:E4/0.42s  1.37:D5/0.21s
+
+Measure 141   221.05s -  222.63s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D5/0.09s  0.09:C5/0.16s
+
+Measure 142   222.63s -  224.21s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  1.09:D#4/0.26s  1.35:F4/0.12s  1.49:D4/0.09s
+
+Measure 143   224.21s -  225.79s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D4/0.16s  0.81:D5/0.16s  0.98:F#4/0.56s  1.53:D5/0.05s
+
+Measure 144   225.79s -  227.37s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D5/0.35s  0.35:A4/0.44s  0.79:F4/0.58s  1.37:D5/0.21s
+
+Measure 145   227.37s -  228.95s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.00:D5/0.26s  0.26:C5/0.14s  0.77:B4/0.33s  1.09:C5/0.12s
+
+Measure 146   228.95s -  230.55s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.63:D4/0.23s  0.86:B4/0.30s  1.16:D#4/0.30s
+
+Measure 147   230.55s -  232.13s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  (rest)
+
+Measure 148   232.13s -  233.71s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.33:D4/0.46s
+
+Measure 149   233.71s -  235.29s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.72:E4/0.21s
+
+Measure 150   235.29s -  236.87s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  0.77:D4/0.30s
+
+Measure 151   236.87s -  238.45s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4] | 0.79: C:maj [C3 E3 G3]
+  Melody:  0.81:C5/0.77s
+
+Measure 152   238.45s -  240.02s
+  Harmony: 0.00: C:maj [C3 E3 G3]
+  Melody:  0.00:C5/0.58s  0.58:G5/0.16s  0.84:C5/0.74s
+
+Measure 153   240.02s -  241.60s
+  Harmony: 0.00: C:maj [C3 E3 G3]
+  Melody:  0.00:C5/1.58s
+
+Measure 154   241.60s -  243.18s
+  Harmony: 0.00: C:maj [C3 E3 G3]
+  Melody:  0.00:C5/1.58s
+
+Measure 155   243.18s -  244.76s
+  Harmony: 0.00: C:maj [C3 E3 G3]
+  Melody:  0.00:C5/0.21s  0.21:G5/0.19s  0.39:C5/1.18s
+
+Measure 156   244.76s -  246.34s
+  Harmony: 0.00: C:maj [C3 E3 G3]
+  Melody:  0.00:C5/1.58s
+
+Measure 157   246.34s -  247.92s
+  Harmony: 0.00: C:maj [C3 E3 G3] | 0.39: G:maj [G3 B3 D4]
+  Melody:  0.00:C5/0.35s  0.35:D5/0.37s  0.72:B4/0.46s  1.18:D5/0.39s
+
+Measure 158   247.92s -  249.50s
+  Harmony: 0.00: G:maj [G3 B3 D4]
+  Melody:  0.00:D5/0.05s  0.05:B4/1.18s  1.23:G5/0.21s  1.44:D4/0.14s
+
+Measure 159   249.50s -  251.08s
+  Harmony: 0.00: G:maj [G3 B3 D4] | 0.79: A:min [A3 C4 E4]
+  Melody:  0.00:D4/0.12s  0.12:B4/0.91s  1.02:E5/0.56s
+
+Measure 160   251.08s -  252.66s
+  Harmony: 0.00: A:min [A3 C4 E4] | 0.39: G:min [G3 A#3 D4]
+  Melody:  0.00:E5/0.46s  0.53:A#4/0.88s  1.53:A5/0.05s
+
+Measure 161   252.66s -  254.24s
+  Harmony: 0.00: D:maj [D3 F#3 A3]
+  Melody:  0.00:A5/0.26s  0.26:D#5/0.49s  0.91:D4/0.67s
+
+Measure 162   254.24s -  255.81s
+  Harmony: 0.00: D:maj [D3 F#3 A3]
+  Melody:  0.00:D4/0.12s  0.12:D5/0.21s  0.98:F#5/0.23s  1.21:A5/0.35s
+
+Measure 163   255.81s -  257.39s
+  Harmony: 0.00: A#:dom7 [A#3 D4 F4 G#4]
+  Melody:  0.16:D4/0.58s  0.74:A#4/0.63s
+
+Measure 164   257.39s -  258.97s
+  Harmony: 0.00: A#:dom7 [A#3 D4 F4 G#4]
+  Melody:  (rest)
+
+Measure 165   258.97s -  260.55s
+  Harmony: 0.00: A#:dom7 [A#3 D4 F4 G#4] | 1.18: G#:maj7 [G#3 C4 D#4 G4]
+  Melody:  1.04:C4/0.35s  1.39:G#4/0.19s
+
+Measure 166   260.55s -  262.13s
+  Harmony: 0.00: G#:maj7 [G#3 C4 D#4 G4]
+  Melody:  0.00:G#4/0.46s
+
+Measure 167   262.13s -  263.71s
+  Harmony: 0.00: G#:maj7 [G#3 C4 D#4 G4]
+  Melody:  (rest)
+
+Measure 168   263.71s -  265.29s
+  Harmony: 0.00: G#:maj7 [G#3 C4 D#4 G4]
+  Melody:  1.56:G5/0.02s
+
+Measure 169   265.29s -  266.87s
+  Harmony: 0.00: G#:maj7 [G#3 C4 D#4 G4] | 0.39: B:dom7 [B3 D#4 F#4 A4]
+  Melody:  0.00:G5/0.19s  0.42:F#4/0.49s
+
+Measure 170   266.87s -  268.45s
+  Harmony: 0.00: B:dom7 [B3 D#4 F#4 A4]
+  Melody:  1.00:G5/0.19s
+
+Measure 171   268.45s -  270.02s
+  Harmony: 0.00: B:dom7 [B3 D#4 F#4 A4]
+  Melody:  (rest)
+
+Measure 172   270.02s -  271.60s
+  Harmony: 0.00: B:dom7 [B3 D#4 F#4 A4]
+  Melody:  (rest)
+
+Measure 173   271.60s -  273.18s
+  Harmony: 0.00: B:dom7 [B3 D#4 F#4 A4]
+  Melody:  (rest)
+
+Measure 174   273.18s -  274.76s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  (rest)
+
+Measure 175   274.76s -  275.95s
+  Harmony: 0.00: D:dom7 [D3 F#3 A3 C4]
+  Melody:  (rest)
